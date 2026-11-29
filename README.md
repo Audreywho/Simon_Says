@@ -10,7 +10,7 @@ The goal of the game is to get through as many levels as possible by clicking th
 
 1. To begin the game click either of the buttons ("left" or "right"), the serial monitor should indicate that you correctly started the game by emitting the text "Game starting...", followed by Level 1 and what "Simon says" (the computer) that you have to press.
    
-3. Each level has the same amount of letters you need to press, for example: Level 1 begins with one letter "L" for "left" or "R" for "right", then it progressis to 2 letters for Level 2 by adding another randomized letter to the Level 1 letter and the pattern contuines, each level getting harder and harder.
+3. Each level has the same amount of letters you need to press, for example: Level 1 begins with one letter "L" for "left" or "R" for "right", then it progresses to 2 letters for Level 2 by adding another randomized letter to the Level 1 letter and the pattern continues, each level getting harder and harder.
 
 ----
 
@@ -33,20 +33,20 @@ The goal of the game is to get through as many levels as possible by clicking th
 ----
 
 
-* Lablled simulation on Tinkercad of the complete circuit diagram:
+* Labelled simulation on Tinkercad of the complete circuit diagram:
 
 <p align="center">
 <img width="692" height="581" alt="Screenshot 2026-11-29 at 1 21 26 PM" src="https://github.com/user-attachments/assets/557cfdb7-4e83-4012-bcdb-cfe664609d8e" />
 </p>
 
 
-* Lablled simulation on Tinkercad of the complete circuit diagram)
+* Labelled simulation on Tinkercad of the complete circuit diagram:
 
 <p align="center">
 <img width="715" height="597" alt="Screenshot 2026-11-29 at 11 17 53 AM" src="https://github.com/user-attachments/assets/2700cb52-9ca5-4941-b7e4-e0513127969a" />
 </p>
 
-* Physcial hardware circuit:
+* Physical hardware circuit:
   
 <p align="center">
 <img width="1448" height="2047" alt="5609" src="https://github.com/user-attachments/assets/671a312c-e3c1-480c-9ec4-c5bdaa8f6e13" />
