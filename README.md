@@ -4,7 +4,7 @@ By Hunter and Audrey
 
 **This project is a recreation of the game "Simon Says", replicated and simplified through an Ardunio Uno circuit.**
 
-The goal of the game is to get through as many levels as possible by clicking the correct "left" and "right" buttons that light up their corresponding LED ("left" is a green LED and "right" is a red LED) while not running out of time, in the randomized order that "Simon" (the computer) says to do. 
+The goal of the game is to get through as many levels as possible by clicking the correct "left" and "right" buttons that light up their corresponding LED ("left" is a green LED and "right" is a red LED) while not running out of time, that "Simon" (the computer) says to do in 3 seconds. 
 
 ----
 
@@ -24,7 +24,7 @@ The goal of the game is to get through as many levels as possible by clicking th
 
 * However, if you pressed the incorrect letter that Simon did not say, Simon will say "Wrong! Game over!" and the game will automatically end
 
-* Additionally, if you take too long to click either button ( ____ AMOUNT OF TIME), Simon will say "Time's up! Game over!" and your game will automatically end
+* Additionally, if you take too long to click either button (3 seconds), Simon will say "Time's up! Game over!" and your game will automatically end
 
 
 
