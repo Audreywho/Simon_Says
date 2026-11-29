@@ -4,7 +4,7 @@ By Hunter and Audrey
 
 **This project is a recreation of the game "Simon Says", replicated and simplified through an Ardunio Uno circuit.**
 
-The goal of the game is to get through as many levels as possible by clicking the correct "left" and "right" buttons that light up their corresponding LED ("left" is a green LED and "right" is a red LED) while not running out of time, that "Simon" (the computer) says to do in 3 seconds. 
+The goal of the game is to get through as many levels as possible by clicking the correct "left" and "right" buttons that light up their corresponding LED ("left" is the green LED and "right" is the red LED) while not running out of time, that "Simon" (the computer) says to do in 3 seconds. 
 
 ----
 
