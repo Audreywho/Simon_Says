@@ -40,7 +40,7 @@ The goal of the game is to get through as many levels as possible by clicking th
 </p>
 
 
-* Labelled simulation on Tinkercad of the complete circuit diagram:
+* Un-labelled simulation on Tinkercad of the complete circuit diagram:
 
 <p align="center">
 <img width="715" height="597" alt="Screenshot 2026-11-29 at 11 17 53 AM" src="https://github.com/user-attachments/assets/2700cb52-9ca5-4941-b7e4-e0513127969a" />
